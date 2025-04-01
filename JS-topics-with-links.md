@@ -1,3 +1,7 @@
+# call, apply and bind:
+
+https://dev.to/codecraftjs/understanding-call-apply-and-bind-essential-methods-in-javascript-d62
+
 # Control Statements in JavaScript
 https://www.geeksforgeeks.org/control-statements-in-javascript/
 
