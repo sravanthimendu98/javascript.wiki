@@ -1,3 +1,7 @@
+# Map .filter and reduce
+
+https://medium.com/@vdsnini/difference-between-map-filter-and-foreach-ff2812f167ee
+
 # call, apply and bind:
 
 https://dev.to/codecraftjs/understanding-call-apply-and-bind-essential-methods-in-javascript-d62
